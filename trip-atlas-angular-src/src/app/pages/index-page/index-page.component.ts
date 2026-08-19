@@ -12,19 +12,19 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
 
     <header class="hero">
       <div class="wrap">
-        <div class="eyebrow">Departing the Netherlands · No flights · No long crossings</div>
-        <h1>Two weeks, <em>overland</em>, in October.</h1>
+        <div class="eyebrow">Vertrek uit Nederland · Geen vluchten · Geen lange overtochten</div>
+        <h1>Twee weken <em>over land</em> in oktober.</h1>
         <p class="lede">
-          Seven routes for a group of friends, all reachable by train or car from the
-          Netherlands, none of them requiring a plane or a long boat crossing. Pick a board
-          below to see the full itinerary, weather notes, and photos.
+          Routes voor een groep vrienden, allemaal bereikbaar per trein of auto vanuit
+          Nederland, zonder vliegtuig of lange boottocht. Kies hieronder een route voor het
+          volledige programma, weerinformatie en foto’s.
         </p>
         <div class="constraints">
-          <span class="pill">No flying</span>
-          <span class="pill">No long boat crossings</span>
-          <span class="pill">~2 weeks</span>
-          <span class="pill">October departure</span>
-          <span class="pill">Group of friends</span>
+          <span class="pill">Niet vliegen</span>
+          <span class="pill">Geen lange boottochten</span>
+          <span class="pill">~2 weken</span>
+          <span class="pill">Vertrek in oktober</span>
+          <span class="pill">Groep vrienden</span>
         </div>
       </div>
     </header>
@@ -35,7 +35,7 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
           <span>No.</span>
           <span>Route</span>
           <span>Via</span>
-          <span>Oct. temps</span>
+          <span>Okt. temp.</span>
           <span></span>
         </div>
 
@@ -45,7 +45,7 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
             <span class="name">{{ route.name }}<span class="sub">{{ route.sub }}</span></span>
             <span class="code">{{ route.code }}</span>
             <span class="temp">{{ route.temp }}</span>
-            <span class="status">view</span>
+            <span class="status">bekijk</span>
           </a>
         }
       </div>
@@ -53,10 +53,11 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
 
     <div class="index-foot">
       <div class="wrap">
-        All routes assume train travel from the Netherlands where possible, with car travel
-        noted for the Balkan legs. Longer legs (Scandinavia, Transylvania) are shown split
-        across two travel days — build in an overnight stop rather than pushing straight
-        through. Weather figures are typical October ranges, not forecasts.
+        Bij alle routes is waar mogelijk uitgegaan van treinreizen vanuit Nederland; voor de
+        Balkantrajecten staat aangegeven wanneer een auto nodig is. Langere trajecten
+        (Scandinavië, Transsylvanië) zijn verdeeld over twee reisdagen — plan een overnachting
+        in plaats van alles achter elkaar af te leggen. De weercijfers zijn gebruikelijke
+        waarden voor oktober, geen voorspellingen.
       </div>
     </div>
   `,

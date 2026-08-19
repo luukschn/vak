@@ -46,9 +46,9 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
         </div>
 
         <div class="section-head">
-          <span class="idx">Itinerary</span>
+          <span class="idx">Programma</span>
           <span class="rule"></span>
-          <h2>Day by day</h2>
+          <h2>Dag voor dag</h2>
         </div>
 
         @for (day of route.days; track day.num) {
@@ -62,9 +62,9 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
         }
 
         <div class="section-head">
-          <span class="idx">Gallery</span>
+          <span class="idx">Galerij</span>
           <span class="rule"></span>
-          <h2>Along the route</h2>
+          <h2>Onderweg</h2>
         </div>
         <div class="gallery">
           @for (g of route.gallery; track g.img) {
@@ -76,7 +76,7 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
         </div>
 
         <div class="notebox">
-          <b>Good for</b>
+          <b>Ideaal voor</b>
           {{ route.goodFor }}
         </div>
 
@@ -87,9 +87,9 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
             <span></span>
           }
           @if (next) {
-            <a [routerLink]="['/', next.slug]">Next: {{ next.name }} →</a>
+            <a [routerLink]="['/', next.slug]">Volgende: {{ next.name }} →</a>
           } @else {
-            <a class="to-index" routerLink="/">Back to all routes →</a>
+            <a class="to-index" routerLink="/">Terug naar alle routes →</a>
           }
         </div>
       </div>

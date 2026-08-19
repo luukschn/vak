@@ -10,10 +10,10 @@ import { RouterLink } from '@angular/router';
       <div class="wrap">
         <a class="mark" routerLink="/">Overland Atlas</a>
         @if (showBack) {
-          <a class="back" routerLink="/">← All routes</a>
+          <a class="back" routerLink="/">← Alle routes</a>
         } @else {
           <nav>
-            <span style="color:var(--paper-dim)">7 routes · Oct · 2 weeks</span>
+            <span style="color:var(--paper-dim)">11 routes · okt · 2 weken</span>
           </nav>
         }
       </div>
