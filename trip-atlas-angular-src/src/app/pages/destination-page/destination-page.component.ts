@@ -3,11 +3,12 @@ import { ActivatedRoute, RouterLink, Router } from '@angular/router';
 import { Title } from '@angular/platform-browser';
 import { TripRoute, getRouteBySlug, getAdjacentSlugs } from '../../data/routes.data';
 import { BoardBarComponent } from '../../components/route-bar/board-bar.component';
+import { VoteWidgetComponent } from '../../components/vote-widget/vote-widget.component';
 
 @Component({
   selector: 'app-destination-page',
   standalone: true,
-  imports: [RouterLink, BoardBarComponent],
+  imports: [RouterLink, BoardBarComponent, VoteWidgetComponent],
   template: `
     @if (route) {
       <app-board-bar [showBack]="true"></app-board-bar>
@@ -79,6 +80,8 @@ import { BoardBarComponent } from '../../components/route-bar/board-bar.componen
           <b>Ideaal voor</b>
           {{ route.goodFor }}
         </div>
+
+        <app-vote-widget [slug]="route.slug"></app-vote-widget>
 
         <div class="pagefoot">
           @if (prev) {
